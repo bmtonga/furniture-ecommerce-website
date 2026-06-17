@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The M's Furniture Products</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-div">
+            <h1 class="logo"> M's Products</h1>
+        </div>
+                <div class="nav">
+                    <svg class="hamburger" id="hamburger" svg="http://www.w3.org/2000/svg" x="0px" y="0px" width="50" height="50" viewBox="0 0 50 50"
+                style="fill: #000000;">
+                <path d="M 3 9 A 1.0001 1.0001 0 1 0 3 11 L 47 11 A 1.0001 1.0001 0 1 0 47 9 L 3 9 z M 3 24 A 1.0001 1.0001 0 1 0 3 26 L 47 26 A 1.0001 1.0001 0 1 0 47 24 L 3 24 z M 3 39 A 1.0001 1.0001 0 1 0 3 41 L 47 41 A 1.0001 1.0001 0 1 0 47 39 L 3 39 z"></path>
+                </svg>
+
+          
+            <ul class="nav-lists" id="navLists">
+                <li class="nav-list"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-list"><a class=" current"href="products.html">Products</a></li>
+                <li class="nav-list"><a class="nav-link" href="contact.html">Contacts</a></li>
+                <li class="nav-list"><a class="nav-link" href="about-us.html">About Us</a></li>
+            </ul>
+                </div>
+          
+    </header>
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navLists = document.getElementById("navLists");
+        
+        hamburger.addEventListener("click", () => {
+            navLists.classList.toggle("active");
+        })
+    </script>
+
+    <div class="container container-3">
+        <div class="sofas">
+            <div class="product-h2">
+               <h2> <span class="border-bottom">Sofas</span></h2>
+            </div>
+            <div class="img-catalog ">
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/sofa-1.jpg" alt="">
+                <div class="catalog-footer">
+                        <p class="description available">Available</p>
+                    <p class="price">K34,000.00</p>
+                </div>
+                <div class="product-btn">
+                    <a href="#" class="btn">Buy Now</a>
+                    <a href="#" class="btn-3">Add to the cart</a>
+                </div>
+                </div>
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/sofa-2.jpg" alt="">
+                   <div class="catalog-footer">
+                    <p class="description available">Available</p>
+                    <p class="price">K25,000.00</p>
+                   </div>
+                   <div class="product-btn">
+                    <a href="#" class="btn">Buy Now</a>
+                    <a href="#" class="btn-3">Add to the cart</a>
+                </div>
+                </div>
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/sofa-3.jpg" alt="">
+                   <div class="catalog-footer">
+                    <p class="description sold-out">Sold Out</p>
+                    <p class="price">K20,000</p>
+                   </div>
+                   <div class="product-btn">
+                    <a href="#" class="btn">Buy Now</a>
+                    <a href="#" class="btn-3">Add to the cart</a>
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="off">
+            <div class="product-h2">
+               <h2><span class="border-bottom">Office Chairs</span></h2>
+            </div>
+            <div class="img-catalog">
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/off-1.jpg" alt="">
+                   <div class="catalog-footer">
+                    <p class="description available">Available</p>
+                    <p class="price">K4,000.00</p>
+                   </div>
+                   <div class="product-btn">
+                    <a href="#" class="btn">Buy Now</a>
+                    <a href="#" class="btn-3">Add to the cart</a>
+                </div>
+                </div>
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/off-2.jpg" alt="">
+                   <div class="catalog-footer">
+                    <p class="description available">Available</p>
+                    <p class="price">K6,000.00</p>
+                   </div>
+                   <div class="product-btn">
+                    <a href="#" class="btn">Buy Now</a>
+                    <a href="#" class="btn-3">Add to the cart</a>
+                </div>
+                </div>
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/off-3.jpg" alt="">
+                  <div class="catalog-footer">
+                    <p class="description sold-out">Sold out</p>
+                    <p class="price">K10,000.00</p>
+                  </div>
+                  <div class="product-btn">
+                    <a href="#" class="btn">Buy Now</a>
+                    <a href="#" class="btn-3">Add to the cart</a>
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="side-table">
+            <div class="product-h2">
+               <h2><span class="border-bottom">Side Tables</span></h2>
+            </div>
+            <div class="img-catalog">
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/s-table-1.jpg" alt="">
+                    <div class="catalog-footer">
+                        <p class="description available">Available</p>
+                    <p class="price">K15,000.00</p>
+                    </div>
+                    <div class="product-btn">
+                        <a href="#" class="btn">Buy Now</a>
+                        <a href="#" class="btn-3">Add to the cart</a>
+                    </div>
+                </div>
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/s-table-2.jpg" alt="">
+                    <div class="catalog-footer">
+                        <p class="description available">Available</p>
+                    <p class="price">K14,000.00</p>
+                    </div>
+                    <div class="product-btn">
+                        <a href="#" class="btn">Buy Now</a>
+                        <a href="#" class="btn-3">Add to the cart</a>
+                    </div>
+                </div>
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/s-table-3.jpg" alt="">
+                    <div class="catalog-footer">
+                        <p class="description available">Available</p>
+                    <p class="price">K14,000.00</p>
+                    </div>
+                    <div class="product-btn">
+                        <a href="#" class="btn">Buy Now</a>
+                        <a href="#" class="btn-3">Add to the cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="lounge">
+            <div class="product-h2">
+               <h2><span class="border-bottom">Lounge Chairs</span></h2>
+            </div>
+            <div class="img-catalog">
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/l-1.jpg" alt="">
+                    <div class="catalog-footer">
+                        <p class="description available">Available</p>
+                    <p class="price">K10,000.00</p>
+                    </div>
+                    <div class="product-btn">
+                        <a href="#" class="btn">Buy Now</a>
+                        <a href="#" class="btn-3">Add to the cart</a>
+                    </div>
+                </div>
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/l-2.jpg" alt="">
+                    <div class="catalog-footer">
+                        <p class="description available">Available</p>
+                    <p class="price">K12,000.00</p>
+                    </div>
+                    <div class="product-btn">
+                        <a href="#" class="btn">Buy Now</a>
+                        <a href="#" class="btn-3">Add to the cart</a>
+                    </div>
+                </div>
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/l-3.jpg" alt="">
+                    <div class="catalog-footer">
+                        <p class="description available">Available</p>
+                    <p class="price">K14,000.00</p>
+                    </div>
+                    <div class="product-btn">
+                        <a href="#" class="btn">Buy Now</a>
+                        <a href="#" class="btn-3">Add to the cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bed">
+            <div class="product-h2">
+               <h2><span class="border-bottom">Beds</span></h2>
+            </div>
+            <div class="img-catalog">
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/bed-1.jpg" alt="">
+                    <div class="catalog-footer">
+                        <p class="description sold-out">sold out</p>
+                    <p class="price">K64,000.00</p>
+                    </div>
+                    <div class="product-btn">
+                        <a href="#" class="btn">Buy Now</a>
+                        <a href="#" class="btn-3">Add to the cart</a>
+                    </div>
+                </div>
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/bed-2.jpg" alt="">
+                   <div class="catalog-footer">
+                    <p class="description available">Available</p>
+                    <p class="price">K54,000.00</p>
+                   </div>
+                   <div class="product-btn">
+                    <a href="#" class="btn">Buy Now</a>
+                    <a href="#" class="btn-3">Add to the cart</a>
+                </div>
+                </div>
+                <div class="img-catolog-container">
+                    <img class="products-img" src="img/bed-3.jpg" alt="">
+                   <div class="catalog-footer">
+                    <p class="description available">Available</p>
+                    <p class="price">K44,000.00</p>
+                   </div>
+                   <div class="product-btn">
+                    <a href="#" class="btn">Buy Now</a>
+                    <a href="#" class="btn-3">Add to the cart</a>
+                </div>
+                </div>
+            </div>
+        </div>
+
+        
+    </div>
+
+        <footer>
+            <div class="container container-2">
+                <div class="footer-wrapper-1">
+                    <div class="footer-hero">
+                        <h3 class="logo">The M's Furniture</h3>
+                        <p>Crafting timeless Comfort
+                            and mordern elegance for your
+                            home.
+                        </p>
+                    </div>
+                        <ul class="footer-links footer-links-0">
+                            <h3>Shop</h3>
+                            <li><a class="footer-link nav-link" href="products.html">Products</a></li>
+                            <li><a class="footer-link nav-link" href="products.html">Arrivals</a></li>
+                        </ul>
+                       
+                            <ul class="footer-links footer-links-1"> 
+                                <h3> Customer Care</h3>
+                                <li><a class="footer-link nav-link" href="contact.html">Contact Us</a></li>
+                                <li class=""><a class="footer-link nav-link" href="faq.html">FAQ</a></li>
+                            </ul>
+                       
+                </div>
+                <div class="footer-wrapper-2">
+                    <div class="footer-rights">
+                        <p class="faint">2026 The M's Furniture.
+                             All rights reserved</p>
+                    </div>
+                    <div class="footer-contacts">
+                        <img class="footer-img" src="img/facebook.png" alt="facebook">
+                        <img  class="footer-img" src="img/insta.png" alt="instagram">
+                        <img class="footer-img" src="img/whatsapp.png" alt="whatsApp">
+                    </div>
+                </div>
+            </div>
+        </footer>
+</body>
+</html>

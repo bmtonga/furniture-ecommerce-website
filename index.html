@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The M's Furniture</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="output.css">
+</head>
+<body>
+  
+    <header>
+        <div class="logo-div">
+            <h1 class="logo"> The M's Furniture</h1>
+        </div>
+                <div class="nav">
+                    <svg class="hamburger" id="hamburger" svg="http://www.w3.org/2000/svg" x="0px" y="0px" width="50" height="50" viewBox="0 0 50 50"
+                style="fill: #000000;">
+                <path d="M 3 9 A 1.0001 1.0001 0 1 0 3 11 L 47 11 A 1.0001 1.0001 0 1 0 47 9 L 3 9 z M 3 24 A 1.0001 1.0001 0 1 0 3 26 L 47 26 A 1.0001 1.0001 0 1 0 47 24 L 3 24 z M 3 39 A 1.0001 1.0001 0 1 0 3 41 L 47 41 A 1.0001 1.0001 0 1 0 47 39 L 3 39 z"></path>
+                </svg>
+
+          
+            <ul class="nav-lists" id="navLists">
+                <li class="nav-list"><a class=" current" href="index.html">Home</a></li>
+                <li class="nav-list"><a class="nav-link"href="products.html">Products</a></li>
+                <li class="nav-list"><a class="nav-link" href="contact.html">Contacts</a></li>
+                <li class="nav-list"><a class="nav-link" href="about-us.html">About Us</a></li>
+            </ul>
+                </div>
+          
+    </header>
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navLists = document.getElementById("navLists");
+        
+        hamburger.addEventListener("click", () => {
+            navLists.classList.toggle("active");
+        })
+    </script>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero">Style your space. Define your life.</h1>
+            <p class="hero-p"> Discover Furniture that 
+                matches your taste and transforms 
+                your interior
+            </p>
+            <a href="products.html" class="btn">Shop now</a>
+        </div>
+    </div>
+
+   <div class="container">
+        <div class="section-1">
+            <div class="text-section">
+                <h2 class="text-section-h2">Timeless Comfort, Crafted for Living</h2>
+                <p class="text-section-p">Discover beautifully 
+                    designed furniture that brings warmth, 
+                    style, and functionality into every room.</p>
+                <a href="products.html" class="btn btn-1">Explore Furniture</a>
+            </div>
+            <img src="img/img-2.jpg" alt="" class="image">
+        </div>
+        <div class="section-2">
+            <div class="text-section text-section-2 ">
+                <h2 class="text-section-h2">Make Space for Better Living</h2>
+                <p class="text-section-p">From modern essentials to statement pieces, find furniture designed to fit your life perfectly.</p>
+                <a href="products.html" class="btn btn-2">View Products</a>
+            </div>
+            <img src="img/img-3.jpg" alt="" class="image">
+        </div>
+   </div>
+   <div class="container-intro"><h2>Why <span class="border-bottom">Trust us?</span></h2></div>
+        <div class="container container-1">
+            <div class="content-wrapper">
+                <img class="content-wrapper-img" src="img/premium.png" alt="Premium image">
+                <div class="text-content">
+                    <h2>Premium Material</h2>
+                    <p>Only the finest sustainably-sourced woods
+                        and textiles.
+                    </p>
+                </div>
+            </div>
+            <div class="content-wrapper">
+                <img class="content-wrapper-img" src="img/safedelivery.png" alt="Safe image">
+                <div class="text-content">
+                    <h2>Safe Delivery</h2>
+                    <p>Secure packing and tracked shipping
+                        to your door.
+                    </p>
+                </div>
+            </div>
+            <div class="content-wrapper">
+                <img class="content-wrapper-img" src="img/lifetime.png" alt="Lifetime image">
+                <div class="text-content">
+                    <h2>Lifetime Support</h2>
+                    <p>Dedicated support and comprehensive warranty.</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="container container-2">
+                <div class="footer-wrapper-1">
+                    <div class="footer-hero">
+                        <h3 class="logo">The M's Furniture</h3>
+                        <p>Crafting timeless Comfort
+                            and mordern elegance for your
+                            home.
+                        </p>
+                    </div>
+                        <ul class="footer-links footer-links-0">
+                            <h3>Shop</h3>
+                            <li><a class="footer-link nav-link" href="products.html">Products</a></li>
+                            <li><a class="footer-link nav-link" href="products.html">Arrivals</a></li>
+                        </ul>
+                       
+                            <ul class="footer-links footer-links-1"> 
+                                <h3> Customer Care</h3>
+                                <li><a class="footer-link nav-link" href="contact.html">Contact Us</a></li>
+                                <li class=""><a class="footer-link nav-link" href="faq.html">FAQ</a></li>
+                            </ul>
+                       
+                </div>
+                <div class="footer-wrapper-2">
+                    <div class="footer-rights">
+                        <p class="faint">2026 The M's Furniture.
+                             All rights reserved</p>
+                    </div>
+                    <div class="footer-contacts">
+                        <img class="footer-img" src="img/facebook.png" alt="facebook">
+                        <img  class="footer-img" src="img/insta.png" alt="instagram">
+                        <img class="footer-img" src="img/whatsapp.png" alt="whatsApp">
+                    </div>
+                </div>
+            </div>
+        </footer>
+</body>
+</html>
